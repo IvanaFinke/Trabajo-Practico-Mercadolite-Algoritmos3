@@ -1,4 +1,4 @@
-# Trabajo final de algoritmos 3: Backend en framework Pelela 
+# Trabajo final de algoritmos 3: Mercadolite
 
 ## Para ejecutarlo desde terminal sin VSCode:
 -Abrir terminal cmd
@@ -6,9 +6,10 @@
 -Instalar pnpm con pnpm install
 -Ejecutar con pnpm run dev 
 
-Mercadolite es una aplicación e-commerce. 
+Mercadolite es una aplicación e-commerce capaz de administrar compras y envíos. 
 
 ## Capturas:
+### Frontend con el framework Pelela
 Login
 <img width="958" height="422" alt="image" src="https://github.com/user-attachments/assets/49fb8fbd-0ceb-40a1-8bf2-294a34e5f00b" />
 
