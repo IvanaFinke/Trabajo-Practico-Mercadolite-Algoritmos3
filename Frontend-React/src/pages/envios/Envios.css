@@ -1,0 +1,65 @@
+.envios-page {
+    box-sizing: border-box;
+    min-height: 100vh;
+    padding: 1.8em 2em;
+    background-color: #f7f9fc;
+}
+
+.envios-page-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 244px;
+    align-items: start;
+}
+
+.envios-page-title.MuiTypography-root {
+    padding-bottom: 0.2em;
+    color: #20243a;
+    font-size: 1.7em;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.envios-search.MuiTextField-root {
+    width: 100%;
+}
+
+.envios-search .MuiOutlinedInput-root {
+    border-radius: 8px;
+    background-color: #fff;
+    color: #30364f;
+    font-size: 1em;
+}
+
+.envios-search .MuiOutlinedInput-notchedOutline {
+    border-color: #e1e7f0;
+}
+
+.envios-search .MuiOutlinedInput-input {
+    padding: 0.6em 1em;
+}
+
+.envios-estado-filtro {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    padding: 0.2em 0.6em;
+    background-color: white;
+    border: 1px solid #e1e7f0;
+    border-radius: 14px;
+    color: #64748b;
+    font-size: 0.85em;
+}
+
+.envios-estado-select.MuiInputBase-root {
+    font-size: 1em;
+    color: #334155;
+}
+
+.envios-estado-select .MuiOutlinedInput-notchedOutline {
+    border: none;
+}
+
+.envios-estado-select .MuiSelect-select {
+    padding: 0.2em 1.8em 0.2em 0;
+    font-weight: 600;
+}

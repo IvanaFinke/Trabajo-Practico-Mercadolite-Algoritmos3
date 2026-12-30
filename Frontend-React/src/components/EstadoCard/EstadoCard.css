@@ -1,0 +1,21 @@
+.card-estado {
+    flex: 1;
+    min-width: 0;
+    box-sizing: border-box;
+    border-radius: 0.8em;
+}
+
+.cantidad-estado {
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.cantidad-demorados {
+    font-weight: 700;
+    color: #ef4444;
+}
+
+.nombre-estado-card{
+    color: rgb(138, 137, 137);
+    font-weight: 500;
+}

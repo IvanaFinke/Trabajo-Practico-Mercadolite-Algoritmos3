@@ -1,0 +1,69 @@
+.pedidos-page {
+    box-sizing: border-box;
+    min-height: 100vh;
+    padding: 1.8em 2em;
+    background-color: #f7f9fc;
+}
+
+.pedidos-page-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 244px;
+    align-items: start;
+}
+
+.pedidos-page-copy {
+    min-width: 0;
+}
+
+.pedidos-page-title.MuiTypography-root {
+    padding-bottom: 0.2em;
+    color: #20243a;
+    font-size: 1.7em;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.pedidos-page-description.MuiTypography-root {
+    max-width: 40em;
+    color: #7886a3;
+    font-size: 1em;
+    line-height: 1.25;
+}
+
+.pedidos-search-form,
+.pedidos-search.MuiTextField-root {
+    width: 100%;
+}
+
+.pedidos-search .MuiOutlinedInput-root {
+    border-radius: 8px;
+    background-color: #fff;
+    color: #30364f;
+    font-size: 1em;
+}
+
+.pedidos-search .MuiOutlinedInput-notchedOutline {
+    border-color: #e1e7f0;
+}
+
+.pedidos-search .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+    border-color: #c5cde0;
+}
+
+.pedidos-search .MuiOutlinedInput-input {
+    padding: 0.6em 1em;
+}
+
+.pedidos-search .MuiOutlinedInput-input::placeholder {
+    color: #858585;
+    opacity: 1;
+}
+
+.pedidos-search-button {
+    padding: 0.25em;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    font-size: 1em;
+    line-height: 1;
+}

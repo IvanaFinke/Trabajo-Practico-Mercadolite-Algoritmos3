@@ -1,0 +1,16 @@
+.encabezado {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.encabezado-tabla th {
+  color: #6b7280;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+
+.transportistas > * {
+  align-self: stretch;
+}

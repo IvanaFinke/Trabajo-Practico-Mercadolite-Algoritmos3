@@ -1,0 +1,140 @@
+.main {
+  align-items: flex-start;
+  background: #f7f9fc;
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  width: 100%;
+}
+
+.boton-volver {
+  align-self: flex-start;
+  color: #64748b;
+  font-size: 0.9rem;
+  font-weight: 600;
+  gap: 0.35rem;
+  margin-bottom: 0.25rem;
+  padding: 0.35rem 0;
+  text-transform: none;
+}
+
+.boton-volver:hover {
+  background: transparent;
+  color: #2563eb;
+}
+
+.titulo {
+  color: #20243a;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.formulario {
+  background: #fff;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  display: grid;
+  gap: 1.15rem 1.25rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 0.5rem;
+  max-width: 56rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  width: 100%;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-width: 0;
+}
+
+.campo label {
+  color: #334155;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.campo .MuiFormControl-root,
+.campo .MuiTextField-root {
+  width: 100%;
+}
+
+.campo .MuiOutlinedInput-root {
+  border-radius: 8px;
+  background: #fff;
+}
+
+.campo .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #94a3b8;
+}
+
+.campo .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #2563eb;
+  border-width: 2px;
+}
+
+.campo .MuiInputBase-input {
+  color: #1e293b;
+}
+
+.campo .MuiFormHelperText-root {
+  margin-left: 0;
+}
+
+.campo-error {
+  color: #d32f2f;
+  font-size: 0.75rem;
+  line-height: 1.66;
+  margin: 0 0.875rem;
+}
+
+.error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  color: #b91c1c;
+  font-size: 0.85rem;
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0.7rem 0.85rem;
+}
+
+.formulario > .MuiDivider-root {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+.acciones {
+  display: flex;
+  gap: 0.75rem;
+  grid-column: 1 / -1;
+  justify-content: flex-end;
+}
+
+.acciones .MuiButton-root {
+  border-radius: 8px;
+  min-width: 7rem;
+  text-transform: none;
+}
+
+.boton-cancelar {
+  border-color: #cbd5e1;
+  color: #475569;
+}
+
+@media (max-width: 640px) {
+  .formulario {
+    grid-template-columns: 1fr;
+  }
+
+  .acciones {
+    flex-direction: column-reverse;
+  }
+
+  .acciones .MuiButton-root {
+    width: 100%;
+  }
+}

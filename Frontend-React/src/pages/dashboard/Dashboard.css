@@ -1,0 +1,33 @@
+.dashboard {
+    box-sizing: border-box;
+    min-height: 100vh;
+    padding: 1.8em 2em;
+    background-color: #f7f9fc;
+    gap:1rem;
+}
+
+.titulo-dashboard {
+    padding-bottom: 0.2em;
+    color: #20243a;
+    font-size: 1.7em;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+
+.estados-entregas {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    width: 100%;
+    margin-top:1rem;
+}
+
+.container-tablas {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1rem;
+    width: 100%;
+    margin-top:1rem;
+}
