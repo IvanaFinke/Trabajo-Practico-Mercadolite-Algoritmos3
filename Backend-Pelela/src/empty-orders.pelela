@@ -1,0 +1,16 @@
+<component view-model="EmptyOrders">
+    <section class="orders-empty-container">
+        <div class="orders-empty-image">
+            <img src="../public/img/carritovacio.png" alt="carrito-vacio" />
+        </div>
+        <div class="orders-empty-information">
+            <h2 class="orders-empty-subtitle">
+                Todavía no hiciste ningún pedido
+            </h2>
+            <p class="orders-empty-text">
+                Explorá el catálogo y encontrá productos para tu primer
+                pedido.
+            </p>
+        </div>
+        </section>
+</component>

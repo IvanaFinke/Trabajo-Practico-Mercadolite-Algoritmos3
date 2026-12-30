@@ -1,0 +1,187 @@
+@import 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap';
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #4f46e5;
+
+    --success-color: #66c789;
+    --warning-color: #c1702c;
+    --error-color: #e63838;
+
+    --price-color: #f59e0b;
+
+    --primary-background-color: #f8fafc;
+    --secondary-background-color: #ffffff;
+    --image-background-color: #f1f2f4;
+
+    --border-color: rgba(179, 178, 177, 0.4);
+    --storage-badge-background-color: rgba(79, 70, 229, 0.1);
+
+    --primary-font-size: 1em;
+    --secondary-font-size: 0.8em;
+    --third-font-size: 0.6em;
+    --title-font-size: 2em;
+
+    --primary-font-family: 'Inter', Arial, Helvetica, sans-serif;
+    --secondary-font-family: 'Inter', sans-serif;
+
+    --bold-font-weight: 700;
+
+    --button-border-radius: 0.5rem;
+
+    --short-padding: 0.5rem;
+    --medium-padding: 0.8rem;
+    --big-padding: 1rem;
+
+    --max-screen-width: 1440px;
+    --max-detail-width: 52rem;
+}
+
+html {
+    font-size: var(--primary-font-size);
+}
+
+body {
+    margin: 0;
+    background-color: var(--primary-background-color);
+    font-family: var(--primary-font-family);
+}
+
+h1 {
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-family: var(--primary-font-family);
+}
+
+button {
+    font-family: inherit;
+}
+
+.botonsepide {
+    width: 22rem;
+    margin-top: 0.5rem;
+}
+
+.input-general {
+    display: block;
+    width: 100%;
+    padding: 0.6em;
+    border: 1px solid #dce3ec;
+    border-radius: 10px;
+    font-family: var(--primary-font-family);
+    font-size: 1em;
+    color: #64748b;
+    box-sizing: border-box;
+}
+
+.navbar-label {
+    padding-right: 1em;
+}
+
+.boton-primario {
+    width: 100%;
+    height: 100%;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: var(--button-border-radius);
+    font-size: var(--secondary-font-size);
+    font-family: var(--primary-font-family);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.boton-secundario {
+    width: 100%;
+    height: 100%;
+    background-color: var(--secondary-background-color);
+    color: var(--error-color);
+    border: 0.2em solid #e2e8f0;
+    border-radius: var(--button-border-radius);
+    font-size: var(--secondary-font-size);
+    font-family: var(--primary-font-family);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.precio {
+    color: var(--price-color);
+    font-family: var(--secondary-font-family);
+    font-optical-sizing: auto;
+    font-weight: var(--bold-font-weight);
+    font-style: normal;
+    margin: 0;
+}
+
+.badge-producto {
+    color: var(--primary-color);
+    border: 1px solid white;
+    background-color: white;
+    padding: 0 var(--short-padding);
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 6em;
+    border-radius: 30px;
+    height: 28px;
+    font-size: var(--primary-font-size);
+}
+/*boton*/
+.barra-boton {
+    width: 100%;
+    max-width: 60vw;
+    height: 2em;
+    margin: 0 auto;
+}
+
+.search-e-icono {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+}
+
+.searchbar {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: 1px solid var(--border-color);
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    padding-left: 1.3em;
+}
+
+.search-e-icono > .boton-primario {
+    flex: none;
+    width: 2em;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    color: white;
+}
+
+.boton-primario > i {
+    font-size: var(--primary-font-size);
+}
+
+.boton-primario:disabled {
+    background-color: #cbd5e1;
+    color: #64748b;
+    cursor: not-allowed;
+}
+@media (max-width: 480px) {
+    .barra-boton {
+        max-width: 100%;
+    }
+}

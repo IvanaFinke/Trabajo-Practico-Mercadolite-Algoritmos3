@@ -1,0 +1,13 @@
+<component view-model="ReseniaCard">
+  <article class="tarjeta-resenia">
+    <div class="resenia-encabezado">
+      <div class="user">
+        <div class="fotito perfil" bind-content="resenia.inicial"></div>
+        <span class="nombreusuario" bind-content="resenia.autor"></span>
+      </div>
+      <span class="fecha" bind-content="resenia.fecha"></span>
+    </div>
+    <estrellas prop-rating="resenia.puntaje"></estrellas>
+    <p class="texto-resenia" bind-content="resenia.comentario"></p>
+  </article>
+</component>

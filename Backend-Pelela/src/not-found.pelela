@@ -1,0 +1,10 @@
+<pelela view-model="NotFound">
+  <main class="not-found">
+    <div class="card">
+        <p class="icon">🔍</p>
+          <h1 class="title">Pagina no encontrada</h1>
+        <p>La pagina que buscas no existe.</p>
+      <button class="boton-primario link" click="irAlCatalogo">Ir al catalogo</button>
+    </div>
+  </main>
+</pelela>

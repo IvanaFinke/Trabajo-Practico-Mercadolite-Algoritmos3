@@ -1,0 +1,13 @@
+<component view-model="HeaderMercadoLite">
+  <header class="header">
+    <div class="logo">
+      <div class="icono-logo">M</div>
+      <p>MercadoLite</p>
+    </div>
+    <nav class="navbar-header">
+      <a class="boton-terciario" bind-class="claseMisPedidos" click="irAMisPedidos">Mis pedidos</a>
+      <a class="boton-terciario" bind-class="claseCatalogo" click="irACatalogo">Catálogo</a>
+      <a class="boton-terciario" click="salir">Salir</a>
+    </nav>
+  </header>
+</component>

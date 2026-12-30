@@ -1,0 +1,22 @@
+<pelela view-model="Orders">
+    <empty-orders if="noOrders"></empty-orders>
+    <main class="orders-container" bind-class="noOrdersContainerClass">
+        <div class="orders-information">
+            <h3 class="orders-information-title">Mis Pedidos</h3>
+            <p class="orders-information-subtitle" bind-content="ordersAmount">Pedidos</p>
+        </div>
+
+        <div class="barra-boton">
+            <div class="search-e-icono">
+                <input type="search" class="searchbar" placeholder="Buscar pedidos" enter="buscar" bind-value="textoABuscar" />
+                <button click="buscar" class="boton-primario">
+                    <i class="ph ph-magnifying-glass"></i>
+                </button>
+            </div>
+        </div>
+
+        <div for-each="order of orders" index="indiceActual">
+            <order-row prop-order="order" prop-indice-actual="indiceActual" prop-indice="indice"></order-row>
+        </div>
+    </main>
+</pelela>

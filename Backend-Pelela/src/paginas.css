@@ -1,0 +1,66 @@
+.paginas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1em;
+    height: 36px;
+    flex-wrap: nowrap;
+}
+
+.paginas > button {
+    height: 36px;
+    min-height: 36px;
+    box-sizing: border-box;
+}
+
+.pagina {
+    background-color: var(--secondary-color);
+    border: 1px solid var(--border-color);
+    cursor: pointer;
+    border-radius: var(--button-border-radius);
+}
+
+.pagina-anterior:hover,
+.pagina:hover,
+.pagina-siguiente:hover {
+    background-color: color-mix(
+        in srgb,
+        var(--secondary-color),
+        black 10%
+    );
+}
+
+.boton-primario:hover {
+    background-color: color-mix(
+        in srgb,
+        var(--primary-color),
+        black 20%
+    );
+}
+
+.paginas > .pagina,.paginas > .boton-primario {
+    width: 2em;
+}
+
+.paginas > .pagina,
+.paginas > .boton-primario {
+    width: 2em;
+    min-width: 2em;
+    padding-inline: 0;
+}a
+
+.pagina-anterior {
+    color: rgb(179, 178, 177);
+}
+
+.paginas > .pagina-anterior,
+.paginas > .pagina-siguiente {
+    width: auto;
+    min-width: auto;
+    padding-inline: 1em;
+}
+
+.pagina-siguiente {
+    color: var(--primary-color);
+}

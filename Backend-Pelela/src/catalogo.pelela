@@ -1,0 +1,20 @@
+<pelela view-model="Catalogo">
+    <main class="catalogo">
+        <search class="filtros">
+            <div class="barra-boton">
+                <div class="search-e-icono">
+                    <input type="search" class="searchbar" placeholder="Buscar productos" enter="buscar" bind-value="busqueda" />
+                    <button click="buscar" class="boton-primario">
+                        <i class="ph ph-magnifying-glass"></i>
+                    </button>
+                </div>
+            </div>
+            <p class="frase-produc" bind-content="cantidadProductos"></p>
+        </search>
+        <section class="productos">
+            <div for-each="producto of productos" index="indiceActual">
+                <producto-card prop-producto="producto"></producto-card>
+            </div>
+        </section>
+    </main>
+</pelela>

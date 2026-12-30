@@ -1,0 +1,81 @@
+
+<pelela view-model="HacerPedido">
+    <div class="body">
+        <main class="confirm-main">
+            <section class="confirm-producto">
+                <article class="confirm-producto-informacion">
+                    <div class="confirm-producto-imagen">
+                        <img bind-src="imagen" bind-alt="title" />
+                    </div>
+                    <div>
+                        <h1 bind-content="title"></h1>
+                        <p bind-content="priceAndQuantityData"></p>
+                    </div>
+                </article>
+                <article class="confirm-producto-precio">
+                    <span>Total</span>
+                    <strong class="precio" bind-content="totalPrice"></strong>
+                </article>
+            </section>
+            <form class="confirm-main-datos">
+                <h2>Datos de entrega</h2>
+                <article class="confirm-main-formulario">
+                    <div class="confirm-main-formulario-input input-completo">
+                        <label>
+                            Nombre y apellido
+                            <input class="input-general" type="text" bind-class="formulario.claseNombreApellido" bind-value="formulario.fullname" bind-enabled="shouldBeEnabled" />
+                        </label>
+                        <validador const-atributo="nombreApellido" prop-element="formulario"></validador>
+                    </div>
+                    <div class="confirm-main-formulario-input input-completo">
+                        <label>
+                            Email
+                            <input class="input-general" type="email" bind-class="formulario.claseEmail" bind-value="formulario.email" bind-enabled="shouldBeEnabled"/>
+                        </label>
+                        <validador const-atributo="email" prop-element="formulario"></validador>
+                    </div>
+                    <div class="confirm-main-formulario-input">
+                        <label>
+                            Teléfono
+                            <input class="input-general" type="tel" bind-class="formulario.claseTelefono" bind-value="formulario.phone" bind-enabled="shouldBeEnabled"/>
+                        </label>
+                        <validador const-atributo="telefono" prop-element="formulario"></validador>
+                    </div>
+                    <div class="confirm-main-formulario-input">
+                        <label>
+                            Localidad
+                            <input class="input-general" type="text" bind-class="formulario.claseLocalidad" bind-value="formulario.locality" bind-enabled="shouldBeEnabled"/>
+                        </label>
+                        <validador const-atributo="localidad" prop-element="formulario"></validador>
+                    </div>
+                    <div class="confirm-main-formulario-input input-completo">
+                        <label>
+                            Dirección
+                            <input class="input-general" type="text" bind-class="formulario.claseDireccion" bind-value="formulario.address" bind-enabled="shouldBeEnabled"/>
+                        </label>
+                        <validador const-atributo="direccion" prop-element="formulario"></validador>
+                    </div>
+                    <div class="confirm-main-formulario-input input-completo">
+                        <label>
+                            Método de entrega
+                            <select class="input-general" bind-class="formulario.claseMetodoEntrega" bind-value="formulario.deliverMethod" bind-enabled="shouldBeEnabled">
+                                <option>Envío a domicilio</option>
+                                <option>Retiro en sucursal</option>
+                            </select>
+                        </label>
+                        <validador const-atributo="metodoEntrega" prop-element="formulario"></validador>
+                    </div>
+                </article>
+                <article class="confirm-main-botones">
+                    <button class="boton-secundario confirm-main-boton-cancelar" type="button" click="cancelar" if="buttonShouldBeEnabled">
+                        Cancelar
+                    </button>
+                    <button class="boton-primario" type="button" click="guardarPedido" if="buttonShouldBeEnabled">
+                        Confirmar pedido
+                    </button>
+                </article>
+            </form>
+            <div class="mensaje-exito" bind-content="mensajeExito" if="mensajeExito"></div>
+        </main>
+    </div>
+</pelela>

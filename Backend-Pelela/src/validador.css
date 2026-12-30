@@ -1,0 +1,5 @@
+.error {
+    font-size: var(--secondary-font-size);
+    color: #ef4444;
+    margin: 0.3em 0 0;
+}

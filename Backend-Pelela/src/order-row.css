@@ -1,0 +1,182 @@
+.orders-card {
+    background-color: var(--secondary-background-color);
+    display: flex;
+    flex-direction: row;
+    border-radius: 10px;
+    border: 1px solid #dbd7d7;
+    flex-wrap: wrap;
+}
+
+.card-details {
+    display: flex;
+    flex-direction: row;
+}
+
+.card-details-image {
+    width: 5em;
+    border-radius: 0.6em;
+    margin: 1.2em;
+    border: 1px solid #e9e9e3;
+}
+
+.card-details-information {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    padding-top: 1.5em;
+}
+
+.information-text {
+    margin: 0;
+}
+
+.information-text-order {
+    color: #afabab;
+    font-size: 0.7em;
+}
+
+.information-text-name {
+    font-weight: bold;
+}
+
+.information-text-quantity {
+    color: #979292;
+    font-size: 0.9em;
+}
+
+.information-text-price {
+    display: none;
+}
+
+.card-actions {
+    margin-left: auto;
+    padding-right: 1.2em;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1.2em;
+    align-items: center;
+    justify-content: center;
+}
+
+.labels-confirmed {
+    color: var(--success-color);
+    background-color: #cde9d7;
+    border-radius: 0.6em;
+    padding: 0.4em;
+    font-size: 0.7em;
+    font-weight: bold;
+}
+
+.labels-pending {
+    color: var(--warning-color);
+    background-color: #fde6c8;
+    border-radius: 10px;
+    padding: 0.4em;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.labels-canceled {
+    color: var(--error-color);
+    background-color: #fdd0c8;
+    border-radius: 10px;
+    padding: 0.4em;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.precio {
+    font-size: 1.1em;
+}
+
+.card-actions-labels {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2em;
+}
+
+.card-actions-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2em;
+}
+
+.boton-primario{
+    border-radius: 10px;
+    padding: 0.6em 1.9em;
+}
+
+.buttons-cancel {
+    color: #ff0000;
+    background-color: transparent;
+    border: none;
+}
+
+.not-displayed {
+    display: none;
+}
+
+
+@media all and (max-width: 375px) {
+    .orders-card {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        padding-top: 20px;
+    }
+
+    .card-details-image {
+        width: 4.4em;
+        margin-right: 0.6em;
+        margin-bottom: 0;
+    }
+
+    .information-product {
+        display: flex;
+        flex-direction: column;
+        gap: 0.1em;
+    }
+
+    .information-text-quantity {
+        font-size: 0.7em;
+    }
+
+    .information-text-order {
+        position: absolute;
+        top: 1em;
+        left: 1em;
+    }
+
+    .card-actions {
+        display: flex;
+        flex-direction: column;
+        margin: 0;
+        align-items: center;
+        padding: 0;
+    }
+
+    .labels-confirmed,
+    .labels-pending {
+        position: absolute;
+        top: 0.6em;
+        right: 1em;
+    }
+
+    .precio {
+        display: none;
+    }
+
+    .card-actions-buttons {
+        display: flex;
+        flex-direction: row-reverse;
+        padding-bottom: 1em;
+        gap: 0.6em;
+        width: 100%;
+        justify-content: space-evenly;
+    }
+
+    .information-text-price {
+        display: inline-block;
+    }
+}

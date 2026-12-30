@@ -1,0 +1,27 @@
+<pelela view-model="Login">
+    <main class="login-container">
+    <div class="login-logo">M</div>
+    <section class="login-header">
+        <h2 class="login-header-title">Bienvenido a MercadoLite</h2>
+        <p class="login-header-description">
+            Ingrese su nombre para empezar a comprar
+        </p>
+    </section>
+    <div class="login-form">
+        <label class="login-form-label"
+            >Decinos tu nombre
+            <input
+                bind-value="formulario.username"
+                placeholder="Ej: Julieta Fernandez"
+                class="input-general login-form-input"
+                bind-class="formulario.claseUsername"
+                enter="logIn"
+            />
+        </label>
+        <validador const-atributo="username" prop-element="formulario"></validador>
+        <button click="logIn" type="button" class="boton-primario">
+            Ingresar
+        </button>
+    </div>
+</main>
+</pelela>

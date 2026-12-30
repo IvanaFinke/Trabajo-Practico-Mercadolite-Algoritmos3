@@ -1,0 +1,6 @@
+<component view-model="Estrellas">
+  <div class="puntaje">
+    <span class="estrellas" bind-content="escribeEstrellas"></span>
+    <p bind-content="rating"></p>
+  </div>
+</component>

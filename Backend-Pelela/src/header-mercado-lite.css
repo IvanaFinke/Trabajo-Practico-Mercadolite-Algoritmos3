@@ -1,0 +1,109 @@
+/* Styles for HeaderMercadoLite component */
+
+.catalogo > .productos, .header {
+    padding-inline: var(--big-padding);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    padding-inline: var(--big-padding);
+    background-color: #f5f2f2;
+}
+
+.navbar-header{
+    display: flex;
+    height: 100%; 
+    padding-right: 1.5em;   
+}
+
+.boton-terciario{
+    background-color: transparent;
+    padding: 1em;
+    border: none;
+    height: 100%;
+    transition: all 0.2s;
+    text-decoration: none;
+    color: #000;
+    cursor: pointer;
+}
+
+.boton-terciario:hover{
+    background-color: #ddd;
+}
+
+.boton-seleccionado,
+.boton-seleccionado:hover {
+    background-color: #9995db;
+    font-weight: 700;
+    cursor: default;
+    pointer-events: none;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    grid-area: logo;
+    padding-left: 0.5em;
+}
+
+.icono-logo {
+    border-radius: 30%;
+    background-color: #4f46e5;
+    width: 24px;
+    height: 24px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    align-content: center;
+    font-size: 15px;
+}
+
+.logo > p {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.mis-pedidos {
+    border: none;
+    cursor: pointer;
+    background-color: var(--primary-background-color);
+    font-weight: 700;
+    font-size: calc(var(--primary-font-size));
+    grid-area: mis-pedidos;
+}
+
+.mis-pedidos:hover {
+    color: gray;
+}
+
+@media(width <= 375px){
+    
+    .header {
+        grid-template-columns: auto 1fr;
+        grid-template-rows: auto auto;
+        grid-template-areas:
+            "logo mis-pedidos"
+            "busqueda busqueda";
+        width: 100%;
+        height: auto;
+        background-color: var(--secondary-color);
+        justify-content: space-between;
+        padding: 0;
+    }
+
+    button > span {
+        display: none;
+    }
+
+    .mis-pedidos {
+        background-color: var(--secondary-color);
+        width: fit-content;
+        height: fit-content;
+        font-size: calc(var(--primary-font-size)*0.8);
+    }
+
+}

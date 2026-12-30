@@ -1,0 +1,20 @@
+<component view-model="ProductoCard">
+    <article class="producto-container" bind-class="disponibilidad">
+        <button class="btn-prod"  bind-enabled="producto.hayStock" click="irADetalle">
+            <div class="badge-img">
+                <p class="badge-producto" bind-content="producto.categoria"></p>
+                <img bind-src="producto.imagen" bind-alt="producto.nombre" />
+            </div>
+            <div class="producto-info">
+                <h2 class="titulo-prod" bind-content="producto.nombre"></h2>
+                <div class="precio-puntaje-stock">
+                    <p class="precio precio-prod-info" bind-content="producto.precioFormateado"></p>
+                    <div class="puntaje-stock">
+                        <estrellas prop-rating="producto.rating"></estrellas>
+                        <p class="stock" bind-content="stock"></p>
+                    </div>
+                </div>
+            </div>
+        </button>
+    </article>
+</component>

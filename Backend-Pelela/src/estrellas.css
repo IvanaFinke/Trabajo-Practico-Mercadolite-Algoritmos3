@@ -1,0 +1,15 @@
+.puntaje {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.puntaje .estrellas {
+  color: var(--price-color);
+  letter-spacing: 2px;
+}
+
+.puntaje p {
+  font-size: var(--secondary-font-size);
+  color: #555;
+}

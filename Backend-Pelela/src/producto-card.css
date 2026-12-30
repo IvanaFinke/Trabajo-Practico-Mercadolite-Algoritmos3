@@ -1,0 +1,144 @@
+producto-card {
+    display: block;
+    min-width: 0;
+    width: 100%;
+}
+
+.producto-container {
+    border: 2px solid rgb(179, 178, 177, 20%);
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 1em;
+    display: flex;
+    flex-direction: column;
+    padding:0;
+    width: 100%;
+    height: 24rem;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.btn-prod{
+    border:none;
+    width:100%;
+    height: 100%;
+    cursor: pointer;
+    padding:0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+.badge-img > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.badge-img {
+    position: relative;
+    width: 100%;
+    height: 190px;
+    flex: 0 0 190px;
+    overflow: hidden;
+    border-top-left-radius: 0.9em;
+    border-top-right-radius: 0.9em;
+}
+
+.badge-producto {
+    border: 1px solid var(--border-color);
+    max-width: 10em;
+    width:7em;
+    left: 10px;
+    font-size: calc(var(--primary-font-size)*0.8);
+}
+
+.sinStock{
+    color: gray;
+    .precio, .puntaje .estrellas, .badge-producto{
+        color:gray;
+    }
+    
+    .producto-container, .producto-info,s{
+        background-color: rgba(194, 194, 194, 0.2);
+    }
+}
+
+.precio{
+    font-size: calc(var(--third-font-size)*2.5)
+}
+.producto-info {
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    padding: 0 1em;
+    width: 100%;
+    flex: 1;
+    gap: 0.6em;
+    min-height: 0;
+}
+
+.titulo-prod {
+    margin-top: 0.5em;
+}
+
+.puntaje {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    height: fit-content;
+    flex-wrap: wrap;
+    gap:0.1em;
+}
+
+.puntaje > ol, .mis-pedidos, .navbar-label {
+    margin: 0;
+    padding: 0;
+}
+
+.puntaje > p {
+    padding-left: 6px;
+    margin: 0;
+    font-size: calc(var(--primary-font-size) * 0.4rem);
+    color: gray;
+    font-weight: 500;
+}
+
+.precio-puntaje-stock {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    width: 100%;
+}
+
+.puntaje-stock {
+    display: flex;
+    flex-direction: column;
+    gap:0.3em;
+}
+
+.stock {
+    color: rgb(179, 178, 177);
+    font-weight: 300;
+    font-size: 0.9em;
+}
+
+.puntaje i, .puntaje p, .stock{
+    font-size: 1em;
+}
+
+@media(width <= 375px){
+    .producto-info {
+      gap:0.2em;
+    }
+    .precio-prod-info{
+      display: flex;
+      align-self: self-start;
+      margin: 0;
+    }
+
+}

@@ -1,0 +1,13 @@
+<component view-model="Paginas">
+  <nav class="paginas">
+    <button class="boton-secundario pagina-anterior">
+      Anterior
+    </button>
+    <button class="boton-primario">1</button>
+    <button class="pagina">2</button>
+    <button class="pagina">3</button>
+    <button class="boton-secundario pagina-siguiente">
+      Siguiente
+    </button>
+  </nav>
+</component>

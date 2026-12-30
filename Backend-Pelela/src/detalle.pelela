@@ -1,0 +1,67 @@
+<pelela view-model="Detalle">
+  <main class="detalle-producto-page">
+    <div class="mensaje-error" if="mensajeError" bind-content="mensajeError"></div>
+    <article class="detalle-producto">
+      <section class="galeria">
+        <img class="foto1" bind-src="imagenPrincipal" bind-alt="producto.nombre" />
+        <div class="miniaturas">
+          <img for-each="miniatura of miniaturas" bind-src="miniatura.imagen" bind-alt="producto.nombre" bind-class="miniatura.clase" click="seleccionarImagen" />
+        </div>
+      </section>
+
+      <section class="info">
+        <span class="badge" bind-content="producto.categoria"></span>
+        <h1 bind-content="producto.nombre"></h1>
+        <div class="puntuacion">
+          <estrellas prop-rating="producto.rating"></estrellas>
+        </div>
+
+        <p class="precio">
+          <span bind-content="producto.precioFormateado"></span>
+          <span class="descuento" bind-content="producto.descuentoFormateado"></span>
+          <span class="precio-anterior" bind-content="producto.precioAnteriorFormateado"></span>
+        </p>
+
+        <p class="codigo">
+          SKU: <span bind-content="producto.sku"></span>
+        </p>
+        <p class="stock" if="producto.hayStock">
+          ● En stock — <span bind-content="producto.stock"></span> disponibles
+        </p>
+        <p class="stock agotado" if="producto.sinStock">Sin stock</p>
+        <p class="descripcion" bind-content="producto.descripcion"></p>
+        <div class="bloque-cantidad" if="producto.hayStock">
+          <span class="etiqueta-cantidad">Cantidad</span>
+          <div class="cantidad">
+            <button class="menos" click="restar">-</button>
+            <span class="numactual" bind-content="cantidad"></span>
+            <button class="mas" click="sumar">+</button>
+          </div>
+          <p class="pedido-minimo">
+            Pedido minimo: <span bind-content="producto.cantidadMinima"></span> unidades
+          </p>
+          </div>
+
+      <div class="botonsepide">
+        <button class="boton-primario" bind-enabled="puedeHacerPedido" click="hacerPedido" bind-content="producto.botonSinStock"></button>
+      </div>
+      </section>
+    </article>
+
+  <section class="resenias">
+    <h2>Reseñas</h2>
+    <div class="contenedor-resenias">
+      <div class="resumen-puntaje">
+        <h3 bind-content="producto.ratingFormateado"></h3>
+        <estrellas prop-rating="producto.rating"></estrellas>
+        <p bind-content="producto.cantidadReseniasTexto"></p>
+      </div>
+      <div class="lista-resenias">
+        <div for-each="resenia of resenias">
+          <resenia-card prop-resenia="resenia"></resenia-card>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+</pelela>

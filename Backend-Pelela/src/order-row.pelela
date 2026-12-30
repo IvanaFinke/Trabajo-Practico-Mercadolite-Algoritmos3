@@ -1,0 +1,36 @@
+<component view-model="OrderRow">
+    <section class="orders-card">
+        <article class="card-details">
+            <img
+                bind-src="order.product.thumbnail"
+                class="card-details-image"
+            />
+            <div class="card-details-information">
+                <p class="information-text information-text-order" bind-content="orderLabel">
+                        
+                    </p>
+                    <div class="information-product">
+                        <p class="information-text information-text-name" bind-content="orderName"></p>
+                        <p class="information-text information-text-quantity" bind-content="OrdersInformation"></p>
+                        <p class="information-text labels-price information-text-price" bind-content="orderAttention"></p>
+                    </div>
+                </div>
+            </article>
+            <div class="card-actions">
+                <div class="card-actions-labels">
+                    <div class="labels-confirmed" if="isConfirmed" bind-content="isConfirmedLabel"></div>
+                    <div class="labels-pending" if="isPending" bind-content="isPendingLabel"></div>
+                    <div class="labels-canceled" if="isCanceled" bind-content="isCanceledLabel"></div>
+                    <p class="precio" bind-content="orderAttention"></p>
+                </div>
+                <div class="card-actions-buttons">
+                    <button type="button" class="boton-primario" click="goToOrderRow">
+                        Ver detalle
+                    </button>
+                    <button type="button" class="boton-secundario buttons-cancel" click="cancelOrder" bind-class="cancelClass">
+                        Cancelar
+                    </button>
+                </div>
+            </div>
+    </section>
+</component>
