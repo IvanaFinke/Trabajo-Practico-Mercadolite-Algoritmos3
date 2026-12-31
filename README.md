@@ -1,10 +1,36 @@
 # Trabajo final de algoritmos 3: Mercadolite
-Mercadolite es una aplicación e-commerce capaz de administrar compras y envíos. <br>
+Mercadolite es una aplicación e-commerce capaz de administrar compras y envíos para la materia Algoritmos 3 de la Universidad Nacional de San Martin <br>
 
 [![CI](https://github.com/IvanaFinke/Trabajo-Practico-Mercadolite-Algoritmos3/actions/workflows/ci.yml/badge.svg)](https://github.com/IvanaFinke/Trabajo-Practico-Mercadolite-Algoritmos3/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/IvanaFinke/Trabajo-Practico-Mercadolite-Algoritmos3/graph/badge.svg?token=SMWWPGQ2PW)](https://codecov.io/gh/IvanaFinke/Trabajo-Practico-Mercadolite-Algoritmos3)
 
+## Dependencias
+| Dependencia | Versión |                                    Qué hace |
+| :---------- | :-----: | ------------------------------------------: |
+| Pnpm        | 11.25.0 | Administrar dependencias y ejecutar scripts |
+| Vitest      |  5.0.2  |                            Test de frontend |
+| Biome       |  0.3.3  |                      Formateo y refactoring |
+| Node        | 24.20.0 |             Controlador del pool de eventos |
+| Gradle      |  9.8.0  |              Administrador de proyectos JDK |
+| PelelaJS    |  1.2.2  |          Framework MVC basado en Typescript |
+| Kotest      |  6.2.5  |                 Test de backend para Kotlin |
+| Axios       |  1.20.0 |              Comunicación con los endpoints |
+| React       |  19.3.0 |Librería de componentes con lógica Typescript|
+
+
 ## Para ejecutarlo desde terminal sin VSCode:
--Abrir terminal cmd <br>
+-Abrir terminal en la URL del proyecto <br>
+### Primero el backend Kotlin:
+- cd Backend-Kotlin
+- ./gradlew bootRun
+
+### Segundo el back de Pelela:
+- cd Backend-Pelela
+-Dirigirse al archivo package.json con dir package.json <br>
+-Instalar pnpm con pnpm install <br>
+-Ejecutar con pnpm run dev <br>
+
+### Frontend React:
+- cd Frontend-React
 -Dirigirse al archivo package.json con dir package.json <br>
 -Instalar pnpm con pnpm install <br>
 -Ejecutar con pnpm run dev <br>
