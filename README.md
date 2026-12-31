@@ -1,7 +1,7 @@
 # Trabajo final de algoritmos 3: Mercadolite
 Mercadolite es una aplicación e-commerce capaz de administrar compras y envíos. <br>
 
-[![CI](https://github.com/IvanaFinke/Trabajo-Practico-Mercadolite-Algoritmos3/actions/workflows/ci.yml/badge.svg)](https://github.com/IvanaFinke/Trabajo-Practico-Mercadolite-Algoritmos3/actions/workflows/ci.yml) ![Coverage](./.github/badges/jacoco.svg)
+[![CI](https://github.com/IvanaFinke/Trabajo-Practico-Mercadolite-Algoritmos3/actions/workflows/ci.yml/badge.svg)](https://github.com/IvanaFinke/Trabajo-Practico-Mercadolite-Algoritmos3/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/IvanaFinke/Trabajo-Practico-Mercadolite-Algoritmos3/graph/badge.svg?token=SMWWPGQ2PW)](https://codecov.io/gh/IvanaFinke/Trabajo-Practico-Mercadolite-Algoritmos3)
 
 ## Para ejecutarlo desde terminal sin VSCode:
 -Abrir terminal cmd <br>
