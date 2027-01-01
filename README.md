@@ -17,11 +17,15 @@ Mercadolite es una aplicación e-commerce capaz de administrar compras y envíos
 | React       |  19.3.0 |Librería de componentes con lógica Typescript|
 
 
-## Para ejecutarlo desde terminal sin VSCode:
--Abrir terminal en la URL del proyecto <br>
+## Para ejecutarlo:
+-Abrir terminal <br>
+-En github ir a "<> Code" -> "HTTPS" -> copiar url HTTPS <br>
+-Escribir en terminal git clone https://github.com/IvanaFinke/Trabajo-Practico-Mercadolite-Algoritmos3.git <br>
+-Pararse en la carpeta con cd Trabajo-Practico-Mercadolite-Algoritmos3 <br>
+
 ### Primero el backend Kotlin:
-- cd Backend-Kotlin
-- ./gradlew bootRun
+-Ir a la carpeta del back en Kotlin cd Backend-Kotlin
+-Ejecutar el proyecto Gradle ./gradlew bootRun
 
 ### Segundo el back de Pelela:
 - cd Backend-Pelela
@@ -37,36 +41,79 @@ Mercadolite es una aplicación e-commerce capaz de administrar compras y envíos
 
 ## Capturas:
 ### Frontend con el framework Pelela <br>
-Login <br>
-<img width="958" height="422" alt="image" src="https://github.com/user-attachments/assets/49fb8fbd-0ceb-40a1-8bf2-294a34e5f00b" />
+<strong>Login </strong><br>
 
-Catalogo <br>
-<img width="959" height="417" alt="image" src="https://github.com/user-attachments/assets/fbe425b5-a7e8-45a9-bae3-19d6607ef3fe" />
+![Login](capturas/login-pelela.png) <br>
 
-Resultados de la busqueda <br>
-<img width="959" height="419" alt="image" src="https://github.com/user-attachments/assets/15cfe172-5110-4f86-ade3-0f5d1202a0b8" />
+<strong>Catalogo</strong> <br>
 
-Detalle y reseñas del pedido lápiz labial rojo con id 4 <br>
-<img width="959" height="419" alt="image" src="https://github.com/user-attachments/assets/63a7ad7f-ceb8-47e1-984b-28594e24bf96" />
-<img width="954" height="419" alt="image" src="https://github.com/user-attachments/assets/73af1f2d-49bb-4907-93b5-54d22ec24287" />
+![Catalogo](capturas/catalogo-pelela.png)
 
-Hacer un pedido <br>
-<img width="959" height="421" alt="image" src="https://github.com/user-attachments/assets/282beed9-937c-42cf-a087-eb2ad38493fb" />
-<img width="959" height="418" alt="image" src="https://github.com/user-attachments/assets/ff35d5fa-cf73-40b5-9c8b-f3492398ad48" />
+<strong>Resultados de la busqueda</strong> <br>
 
-Validaciones del form de hacer un pedido <br>
-<img width="431" height="415" alt="image" src="https://github.com/user-attachments/assets/49430340-a629-42a2-92e7-2edbb561bf90" />
+![Busqueda](capturas/busqueda-pelela.png)
 
-Mis pedidos vacío <br>
-<img width="959" height="418" alt="image" src="https://github.com/user-attachments/assets/c70d573f-02dd-4c1b-90d5-3789fb9988a7" />
+<strong>Detalle y reseñas del pedido de polvo protéico</strong> <br>
 
-Mis pedidos lleno <br>
-<img width="956" height="418" alt="image" src="https://github.com/user-attachments/assets/a8ce4821-0d9b-4068-af95-bd1e04332a85" />
-<img width="958" height="422" alt="image" src="https://github.com/user-attachments/assets/8e2c984a-aeba-4894-99cf-7419d3edb086" />
+![Detalle](capturas/detalle-pelela1.png)
+![Reseñas](capturas/detalle-pelela2.png)
 
+<strong>Hacer un pedido</strong> <br>
 
+![HacerPedido](capturas/hacer-pedido-pelela.png)
 
+<strong>Validaciones del form de hacer un pedido</strong> <br>
 
+![ValidarHacerPedido](capturas/validaciones-pelela.png)
 
+<strong>Mis pedidos vacío</strong> <br>
+
+![MisPedidoVacio](/capturas/mis-pedidos-vacio.png)
+
+<strong>Confirmar pedido</strong> <br> 
+
+![Confirmar pedido](/capturas/confirmar-pedido-pelela.png)
+
+<strong>Mis pedidos lleno</strong> <br>
+
+![MisPedidosLleno](/capturas/mis-pedidos-pelela.png)
+![MisPedidosLleno2](/capturas/mis-pedidos-pelela2.png)
+
+### Frontend en React
+
+<strong> Dashboard </strong><br>
+
+![Dashboard](/capturas/dashboard-react.png)
+
+<strong> Pedidos pendientes de envío </strong><br>
+
+![Pedidos](/capturas/pedidos-transportista.png)
+
+<strong> Confirmar pedido con validación </strong><br>
+
+![ConfirmarPedidoReact](/capturas/confirmar-pedido-react.png)
+
+<strong> Envíos del sistema </strong><br>
+
+![Envios](/capturas/envios-react.png)
+
+<strong> Envío 11 entregado </strong><br>
+
+![Envio11entregado](/capturas/envio-11.png)
+
+<strong> Envío 11 entregado reflejado en el dashboard </strong><br>
+![dashboard1entregado](/capturas/dashboard-1entr.png)
+
+<strong> Busqueda de envío con destinatario Walter </strong><br>
+
+![Busquedaenvio](/capturas/busqueda-envio.react)
+
+<strong> Panel de control de transportistas </strong><br>
+
+![Transportistas](/capturas/transportistas.png)
+
+<strong> Crear nuevo transportista </strong><br>
+
+![Transportistas](/capturas/nuevo-transportista.png)
 
 
