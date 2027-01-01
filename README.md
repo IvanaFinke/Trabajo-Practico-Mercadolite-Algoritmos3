@@ -106,7 +106,7 @@ Mercadolite es una aplicación e-commerce capaz de administrar compras y envíos
 
 <strong> Busqueda de envío con destinatario Walter </strong><br>
 
-![Busquedaenvio](/capturas/busqueda-envio.react)
+![Busquedaenvio](/capturas/busqueda-envio.react.png)
 
 <strong> Panel de control de transportistas </strong><br>
 
