@@ -28,13 +28,13 @@ Mercadolite es una aplicación e-commerce capaz de administrar compras y envíos
 -Ejecutar el proyecto Gradle ./gradlew bootRun
 
 ### Segundo el back de Pelela:
-- cd Backend-Pelela
+-cd Backend-Pelela
 -Dirigirse al archivo package.json con dir package.json <br>
 -Instalar pnpm con pnpm install <br>
 -Ejecutar con pnpm run dev <br>
 
 ### Frontend React:
-- cd Frontend-React
+-cd Frontend-React
 -Dirigirse al archivo package.json con dir package.json <br>
 -Instalar pnpm con pnpm install <br>
 -Ejecutar con pnpm run dev <br>
